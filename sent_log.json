@@ -814,5 +814,7 @@
     "mission_22_summary": true,
     "daily": true
   },
-  "2026-11-28": {}
+  "2026-11-28": {
+    "daily": true
+  }
 }
