@@ -856,5 +856,7 @@
     "pray_reminder": true,
     "mission_22_summary": true
   },
-  "2026-12-05": {}
+  "2026-12-05": {
+    "daily": true
+  }
 }
