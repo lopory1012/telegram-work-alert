@@ -860,6 +860,7 @@
     "daily": true
   },
   "2026-12-06": {
-    "sun": true
+    "sun": true,
+    "pray_reminder": true
   }
 }
