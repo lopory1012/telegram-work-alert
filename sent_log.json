@@ -885,6 +885,7 @@
     "daily": true
   },
   "2026-12-10": {
-    "visit_report": true
+    "visit_report": true,
+    "thu": true
   }
 }
