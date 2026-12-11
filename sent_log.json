@@ -891,6 +891,7 @@
     "daily": true
   },
   "2026-12-11": {
-    "mission_10_summary": true
+    "mission_10_summary": true,
+    "mission_17_summary": true
   }
 }
