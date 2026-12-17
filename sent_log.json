@@ -929,6 +929,7 @@
   },
   "2026-12-17": {
     "visit_report": true,
-    "thu": true
+    "thu": true,
+    "pray_reminder": true
   }
 }
