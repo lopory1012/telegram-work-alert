@@ -950,5 +950,7 @@
     "pray_reminder": true,
     "daily": true
   },
-  "2026-12-21": {}
+  "2026-12-21": {
+    "mon_edu_11_summary": true
+  }
 }
