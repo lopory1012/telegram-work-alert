@@ -1013,5 +1013,7 @@
     "pray_reminder": true,
     "daily": true
   },
-  "2026-12-31": {}
+  "2026-12-31": {
+    "visit_report": true
+  }
 }
