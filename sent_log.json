@@ -1019,5 +1019,7 @@
     "pray_reminder": true,
     "daily": true
   },
-  "2027-01-01": {}
+  "2027-01-01": {
+    "mission_10_summary": true
+  }
 }
